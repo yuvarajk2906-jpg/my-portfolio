@@ -1,0 +1,50 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;   /* white background */
+    color: #111827;              /* dark readable text */
+    line-height: 1.6;
+}
+
+/* Page container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Name */
+h1 {
+    color: #0284c7;              /* sky blue */
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #475569;
+    margin-bottom: 30px;
+}
+
+/* Section titles */
+h2 {
+    color: #0284c7;              /* sky blue */
+    border-bottom: 2px solid #e0f2fe;
+    padding-bottom: 5px;
+    margin-top: 35px;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Contact links */
+a {
+    color: #0284c7;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
